@@ -1,0 +1,16 @@
+CQ1: Apa saja komponen gado-gado?
+     [sayuran_rebus,pelengkap_gado_gado,saus_kacang]
+CQ2: Bahan apa saja yang terdapat dalam saus kacang?
+     [kacang_tanah,gula_merah,cabai,bawang_putih,garam]
+CQ3: Alergen apa yang dimiliki Budi?
+     [alergen_telur]
+CQ4: Apakah gado-gado tidak aman bagi Ani?
+     [tidak_aman-kacang_tanah-alergen_kacang_tanah]
+CQ5: Hidangan apa saja yang tidak aman bagi Budi?
+     [gado_gado,nasi_goreng,soto_ayam,mi_goreng,pempek]
+CQ6: Apakah gado-gado aman bagi Citra?
+     [aman]
+CQ7: Apakah soto ayam aman bagi Citra?
+     [belum_diketahui]
+CQ8: Hidangan apa saja yang statusnya belum dapat dipastikan (untuk Citra)?
+     [soto_ayam,ayam_goreng_tepung,es_campur]

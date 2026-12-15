@@ -1,0 +1,6 @@
+komponen            | komposisiLengkap
+--------------------+-----------------
+Pelengkap gado-gado | true
+Saus kacang         | true
+Sayuran rebus       | true
+(3 baris)

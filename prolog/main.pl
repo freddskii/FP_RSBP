@@ -27,3 +27,11 @@ run(N) :-
 
 run_all :-
     forall(between(1, 8, N), run(N)).
+
+explain(D, C) :-
+    status(D, C, S),
+    format("~w - ~w: ~w~n", [D, C, S]),
+    forall(unsafe_because(D, C, K, I, A),
+           format("     ~w -> ~w -> ~w~n", [K, I, A])),
+    forall(( has_component(D, K), incomplete_component(K) ),
+           format("     ~w: incomplete~n", [K])).

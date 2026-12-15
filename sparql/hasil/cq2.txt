@@ -1,0 +1,8 @@
+bahan        | mengandungAlergen | alergen
+-------------+-------------------+-------------
+Kacang tanah | ya                | Kacang tanah
+Bawang putih | tidak             |
+Cabai        | tidak             |
+Garam        | tidak             |
+Gula merah   | tidak             |
+(5 baris)

@@ -1,0 +1,10 @@
+PREFIX : <http://example.org/menu#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?bahan ?mengandungAlergen ?alergen WHERE {
+  :saus_kacang :containsIngredient ?i .
+  ?i rdfs:label ?bahan .
+  OPTIONAL { ?i :containsAllergen ?a . ?a rdfs:label ?alergen }
+  BIND(IF(BOUND(?a), "ya", "tidak") AS ?mengandungAlergen)
+}
+ORDER BY DESC(?mengandungAlergen) ?bahan
