@@ -28,4 +28,21 @@ test(one_status_per_pair) :-
     forall(( dish(D), customer(C) ),
            ( findall(S, status(D, C, S), L), length(L, 1) )).
 
+test(reaches_recursive, [nondet]) :-
+    reaches(gado_gado, alergen_kacang_tanah).
+test(dish_allergen, set(A == [alergen_kacang_tanah, alergen_kedelai, alergen_telur])) :-
+    dish_allergen(gado_gado, A).
+test(reaches_matches_unsafe_for) :-
+    forall(( dish(D), customer(C) ),
+           (   unsafe_for(D, C)
+           ->  once(( dish_allergen(D, A), allergic_to(C, A) ))
+           ;   \+ ( dish_allergen(D, A), allergic_to(C, A) )
+           )).
+test(incomplete_component, set(K == [sambal_rumahan, tepung_bumbu_instan, topping_rumahan])) :-
+    incomplete_component(K).
+test(multi_allergy, set(C == [gina, indra, joko, kartika])) :-
+    multi_allergy(C).
+test(safe_menu_citra, true(M == [gado_gado, nasi_goreng, sate_ayam, mi_goreng, ketoprak, pempek, sup_ayam])) :-
+    safe_menu(citra, M).
+
 :- end_tests(competency_questions).
