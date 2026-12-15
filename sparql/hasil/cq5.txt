@@ -1,0 +1,8 @@
+hidangan    | komponen            | bahan | alergen
+------------+---------------------+-------+--------
+Gado-gado   | Pelengkap gado-gado | Telur | Telur
+Mi goreng   | Mi goreng dasar     | Telur | Telur
+Nasi goreng | Telur ceplok        | Telur | Telur
+Pempek      | Adonan pempek       | Telur | Telur
+Soto ayam   | Isian soto          | Telur | Telur
+(5 baris)

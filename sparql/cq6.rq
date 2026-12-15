@@ -1,0 +1,14 @@
+PREFIX : <http://example.org/menu#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?hidangan ?pelanggan ?status WHERE {
+  :gado_gado rdfs:label ?hidangan .
+  :citra rdfs:label ?pelanggan .
+  BIND(
+    IF(EXISTS { :gado_gado :hasComponent ?k1 . ?k1 :containsIngredient ?i . ?i :containsAllergen ?a . :citra :allergicTo ?a },
+      "Tidak Aman",
+      IF(EXISTS { :gado_gado :hasComponent ?k2 . FILTER NOT EXISTS { ?k2 :komposisiLengkap true } },
+        "Belum Diketahui",
+        "Aman"))
+    AS ?status)
+}

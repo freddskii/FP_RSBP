@@ -1,0 +1,15 @@
+PREFIX : <http://example.org/menu#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?hidangan ?komponen ?bahan ?alergen WHERE {
+  ?d a :Dish ;
+     rdfs:label ?hidangan ;
+     :hasComponent ?k .
+  ?k rdfs:label ?komponen ;
+     :containsIngredient ?i .
+  ?i rdfs:label ?bahan ;
+     :containsAllergen ?a .
+  ?a rdfs:label ?alergen .
+  :budi :allergicTo ?a .
+}
+ORDER BY ?hidangan

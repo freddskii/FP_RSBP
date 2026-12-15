@@ -1,0 +1,4 @@
+hidangan  | pelanggan | status
+----------+-----------+-------
+Gado-gado | Citra     | Aman
+(1 baris)
