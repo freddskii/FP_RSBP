@@ -1,0 +1,9 @@
+PREFIX : <http://example.org/menu#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?komponen ?komposisiLengkap WHERE {
+  :gado_gado :hasComponent ?k .
+  ?k rdfs:label ?komponen .
+  OPTIONAL { ?k :komposisiLengkap ?komposisiLengkap }
+}
+ORDER BY ?komponen
