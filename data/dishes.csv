@@ -1,0 +1,13 @@
+id,nama,kategori,komponen
+gado_gado,Gado-gado,salad,sayuran_rebus;pelengkap_gado_gado;saus_kacang
+nasi_goreng,Nasi goreng,nasi,nasi_goreng_dasar;telur_ceplok
+soto_ayam,Soto ayam,sup,kuah_soto;isian_soto;sambal_rumahan
+sate_ayam,Sate ayam,bakaran,daging_sate;saus_kacang;lontong
+mi_goreng,Mi goreng,mi,mi_goreng_dasar
+ketoprak,Ketoprak,salad,isian_ketoprak;bumbu_ketoprak;lontong
+capcay,Capcay,sayur,tumisan_capcay
+pempek,Pempek,ikan,adonan_pempek;kuah_cuko
+ayam_goreng_tepung,Ayam goreng tepung,ayam,ayam_berbumbu;tepung_bumbu_instan
+es_campur,Es campur,minuman,isian_es_campur;topping_rumahan
+tumis_kangkung,Tumis kangkung,sayur,tumis_kangkung_dasar
+sup_ayam,Sup ayam,sup,sayur_sup;nasi_putih

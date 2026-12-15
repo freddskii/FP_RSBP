@@ -22,6 +22,8 @@ test(cq8, set(D == [soto_ayam, ayam_goreng_tepung, es_campur])) :-
     status(D, citra, belum_diketahui).
 test(unsafe_beats_incomplete, all(S == [tidak_aman])) :-
     status(soto_ayam, budi, S).
+test(new_customer_hana, all(S == [tidak_aman])) :-
+    status(gado_gado, hana, S).
 test(one_status_per_pair) :-
     forall(( dish(D), customer(C) ),
            ( findall(S, status(D, C, S), L), length(L, 1) )).

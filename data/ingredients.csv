@@ -1,0 +1,38 @@
+id,nama,alergen
+kacang_tanah,Kacang tanah,alergen_kacang_tanah
+telur,Telur,alergen_telur
+tahu,Tahu,alergen_kedelai
+tempe,Tempe,alergen_kedelai
+kecap_manis,Kecap manis,alergen_kedelai
+terasi,Terasi udang,alergen_krustasea
+udang,Udang,alergen_krustasea
+ikan_tenggiri,Ikan tenggiri,alergen_ikan
+saus_tiram,Saus tiram,alergen_moluska;alergen_kedelai;alergen_gandum
+mi_gandum,Mi gandum,alergen_gandum
+tepung_terigu,Tepung terigu,alergen_gandum
+susu_kental_manis,Susu kental manis,alergen_susu
+ayam,Daging ayam,
+beras,Beras,
+bihun,Bihun beras,
+tepung_sagu,Tepung sagu,
+kentang,Kentang,
+kangkung,Kangkung,
+kol,Kol,
+tauge,Tauge,
+wortel,Wortel,
+sawi,Sawi,
+mentimun,Mentimun,
+tomat,Tomat,
+seledri,Seledri,
+cabai,Cabai,
+bawang_merah,Bawang merah,
+bawang_putih,Bawang putih,
+kunyit,Kunyit,
+gula_merah,Gula merah,
+gula_pasir,Gula pasir,
+garam,Garam,
+cuka,Cuka,
+minyak_sawit,Minyak sawit,
+santan,Santan,
+kelapa_muda,Kelapa muda,
+alpukat,Alpukat,

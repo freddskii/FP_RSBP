@@ -1,0 +1,24 @@
+id,nama,komposisi_lengkap,bahan
+sayuran_rebus,Sayuran rebus,true,kangkung;kol;tauge;kentang
+pelengkap_gado_gado,Pelengkap gado-gado,true,tahu;tempe;telur
+saus_kacang,Saus kacang,true,kacang_tanah;gula_merah;cabai;bawang_putih;garam
+nasi_goreng_dasar,Nasi goreng dasar,true,beras;bawang_merah;bawang_putih;kecap_manis;minyak_sawit;garam
+telur_ceplok,Telur ceplok,true,telur;minyak_sawit
+kuah_soto,Kuah soto,true,ayam;kunyit;bawang_merah;bawang_putih;garam
+isian_soto,Isian soto,true,ayam;bihun;kol;telur;seledri
+sambal_rumahan,Sambal rumahan,false,cabai
+daging_sate,Daging sate,true,ayam;kecap_manis;bawang_putih
+lontong,Lontong,true,beras
+mi_goreng_dasar,Mi goreng dasar,true,mi_gandum;telur;sawi;kecap_manis;bawang_putih;minyak_sawit
+isian_ketoprak,Isian ketoprak,true,bihun;tahu;tauge;mentimun
+bumbu_ketoprak,Bumbu ketoprak,true,kacang_tanah;bawang_putih;cabai;gula_merah;kecap_manis;garam
+tumisan_capcay,Tumisan capcay,true,wortel;sawi;kol;udang;saus_tiram;bawang_putih;minyak_sawit
+adonan_pempek,Adonan pempek,true,ikan_tenggiri;tepung_sagu;telur;garam
+kuah_cuko,Kuah cuko,true,gula_merah;cabai;bawang_putih;cuka
+ayam_berbumbu,Ayam berbumbu,true,ayam;bawang_putih;garam;minyak_sawit
+tepung_bumbu_instan,Tepung bumbu instan,false,tepung_terigu;garam
+isian_es_campur,Isian es campur,true,kelapa_muda;alpukat;gula_pasir;susu_kental_manis
+topping_rumahan,Topping rumahan,false,
+tumis_kangkung_dasar,Tumis kangkung dasar,true,kangkung;cabai;bawang_merah;terasi;minyak_sawit
+sayur_sup,Sayur sup,true,ayam;wortel;kentang;kol;seledri;tomat;bawang_putih;garam
+nasi_putih,Nasi putih,true,beras
