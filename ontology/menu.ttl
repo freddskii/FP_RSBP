@@ -373,3 +373,35 @@
 :citra a owl:NamedIndividual , :Customer ;
     rdfs:label "Citra" ;
     :allergicTo :alergen_krustasea .
+
+:dewi a owl:NamedIndividual , :Customer ;
+    rdfs:label "Dewi" ;
+    :allergicTo :alergen_kedelai .
+
+:eko a owl:NamedIndividual , :Customer ;
+    rdfs:label "Eko" ;
+    :allergicTo :alergen_gandum .
+
+:fajar a owl:NamedIndividual , :Customer ;
+    rdfs:label "Fajar" ;
+    :allergicTo :alergen_susu .
+
+:gina a owl:NamedIndividual , :Customer ;
+    rdfs:label "Gina" ;
+    :allergicTo :alergen_ikan , :alergen_moluska .
+
+:hana a owl:NamedIndividual , :Customer ;
+    rdfs:label "Hana" ;
+    :allergicTo :alergen_kacang_tanah .
+
+:indra a owl:NamedIndividual , :Customer ;
+    rdfs:label "Indra" ;
+    :allergicTo :alergen_kedelai , :alergen_gandum .
+
+:joko a owl:NamedIndividual , :Customer ;
+    rdfs:label "Joko" ;
+    :allergicTo :alergen_telur , :alergen_susu .
+
+:kartika a owl:NamedIndividual , :Customer ;
+    rdfs:label "Kartika" ;
+    :allergicTo :alergen_ikan , :alergen_krustasea .

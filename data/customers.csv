@@ -1,0 +1,12 @@
+id,nama,alergi
+ani,Ani,alergen_kacang_tanah
+budi,Budi,alergen_telur
+citra,Citra,alergen_krustasea
+dewi,Dewi,alergen_kedelai
+eko,Eko,alergen_gandum
+fajar,Fajar,alergen_susu
+gina,Gina,alergen_ikan;alergen_moluska
+hana,Hana,alergen_kacang_tanah
+indra,Indra,alergen_kedelai;alergen_gandum
+joko,Joko,alergen_telur;alergen_susu
+kartika,Kartika,alergen_ikan;alergen_krustasea

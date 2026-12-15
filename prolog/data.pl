@@ -93,6 +93,14 @@ nama(sup_ayam, 'Sup ayam').
 nama(ani, 'Ani').
 nama(budi, 'Budi').
 nama(citra, 'Citra').
+nama(dewi, 'Dewi').
+nama(eko, 'Eko').
+nama(fajar, 'Fajar').
+nama(gina, 'Gina').
+nama(hana, 'Hana').
+nama(indra, 'Indra').
+nama(joko, 'Joko').
+nama(kartika, 'Kartika').
 
 sumber_acuan(alergen_kacang_tanah, 'PerBPOM 20/2021 Pasal 49 ayat (3) huruf d').
 sumber_acuan(alergen_kedelai, 'PerBPOM 20/2021 Pasal 49 ayat (3) huruf d').
@@ -350,7 +358,27 @@ has_component(sup_ayam, nasi_putih).
 customer(ani).
 customer(budi).
 customer(citra).
+customer(dewi).
+customer(eko).
+customer(fajar).
+customer(gina).
+customer(hana).
+customer(indra).
+customer(joko).
+customer(kartika).
 
 allergic_to(ani, alergen_kacang_tanah).
 allergic_to(budi, alergen_telur).
 allergic_to(citra, alergen_krustasea).
+allergic_to(dewi, alergen_kedelai).
+allergic_to(eko, alergen_gandum).
+allergic_to(fajar, alergen_susu).
+allergic_to(gina, alergen_ikan).
+allergic_to(gina, alergen_moluska).
+allergic_to(hana, alergen_kacang_tanah).
+allergic_to(indra, alergen_kedelai).
+allergic_to(indra, alergen_gandum).
+allergic_to(joko, alergen_telur).
+allergic_to(joko, alergen_susu).
+allergic_to(kartika, alergen_ikan).
+allergic_to(kartika, alergen_krustasea).
