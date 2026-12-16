@@ -74,30 +74,27 @@ Model A menggunakan fakta Prolog yang dibangkitkan secara otomatis oleh build.py
 
 ### b. Aturan Inferensi
 
-Aturan ditulis manual di prolog/rules.pl:
+Aturan inferensi ada di prolog/rules.pl:
 
 ```prolog
-% Inference rules (hand-written). Facts come from data.pl.
-
-:- discontiguous allergen/1, ingredient/1, component/1, dish/1, customer/1, nama/2.
-
-% unsafe_because(Dish, Customer, Component, Ingredient, Allergen)
-unsafe_because(D, C, K, I, A) :-
+% to find out why dish D is unsafe for customer C
+unsafe_because(D, C, K, I, A) :- %(Dish, Customer, Component, Ingredient, Allergen)
     has_component(D, K),
     contains_ingredient(K, I),
     contains_allergen(I, A),
     allergic_to(C, A).
 
+% true if dish D has at least one allergen of customer C
 unsafe_for(D, C) :-
     dish(D), customer(C),
     once(unsafe_because(D, C, _, _, _)).
 
-% A dish has incomplete data if any component is not recorded as complete.
+% dish have incomplete data if any component is not recorded as complete
 incomplete(D) :-
     dish(D),
     once(( has_component(D, K), \+ komposisi_lengkap(K, true) )).
 
-% status(Dish, Customer, Status): exactly one status per pair.
+% status(Dish, Customer, Status): exactly one status per pair
 status(D, C, Status) :-
     dish(D), customer(C),
     (   unsafe_for(D, C) -> S = tidak_aman
