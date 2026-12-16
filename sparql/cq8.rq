@@ -1,0 +1,13 @@
+# CQ8: Hidangan apa saja yang statusnya belum dapat dipastikan (untuk Citra)?
+PREFIX : <http://example.org/menu#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?nama WHERE {
+  ?hidangan a :Dish ; rdfs:label ?nama ; :hasComponent ?komponen .
+  FILTER NOT EXISTS { ?komponen :komposisiLengkap true }
+  FILTER NOT EXISTS {
+    ?hidangan :hasComponent/:containsIngredient/:containsAllergen ?alergen .
+    :citra :allergicTo ?alergen .
+  }
+}
+ORDER BY ?nama
