@@ -1,0 +1,8 @@
+# CQ3: Alergen apa yang dimiliki Budi?
+PREFIX : <http://example.org/menu#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?nama WHERE {
+  :budi :allergicTo ?alergen .
+  ?alergen rdfs:label ?nama .
+}
