@@ -5,4 +5,3 @@ Bawang putih | tidak             |
 Cabai        | tidak             |
 Garam        | tidak             |
 Gula merah   | tidak             |
-(5 baris)
